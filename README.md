@@ -42,7 +42,7 @@ pip install -r requirements.txt
 ### 3. Add your datasets
 Place these files in the `data/` folder:
 - `stories.csv` (from Kaggle: shubchat/1002-short-stories-from-project-guttenberg)
-- `Books.csv`, `Ratings.csv`, `Users.csv` (from Kaggle: arashnic/book-recommendation-dataset)
+- `Books.csv`, `Ratings.csv`, `Users.csv` (from Kaggle: [arashnic/book-recommendation-dataset](https://www.kaggle.com/datasets/arashnic/book-recommendation-dataset))
 
 ### 4. Train the SVD model (run once)
 ```bash
